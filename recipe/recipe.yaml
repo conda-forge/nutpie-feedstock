@@ -13,7 +13,7 @@ source:
   sha256: e00bf6c004a345ca95d50a57aa794b1b6a2c39270987da131011e7f672589487
 
 build:
-  number: 0
+  number: 1
   skip: match(python, "<3.12") or ppc64le
 
 requirements:
